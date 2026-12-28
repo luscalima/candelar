@@ -148,14 +148,14 @@
   --radius: 0.625rem;
   color-scheme: light;
 
-  --background: var(--porcelain);
-  --foreground: var(--graphite);
+  --background: var(--color-porcelain);
+  --foreground: var(--color-graphite);
 
-  --surface: var(--porcelain);
+  --surface: var(--color-porcelain);
   --surface-container-low: #F8EFE6;
-  --surface-container: var(--champagne);
+  --surface-container: var(--color-champagne);
   --surface-container-high: #E9E1D8;
-  --on-surface: var(--graphite);
+  --on-surface: var(--color-graphite);
   --on-surface-muted: #635E57;
 
   --primary: #914C25;
@@ -163,7 +163,7 @@
   --primary-container: #FFDBCB;
   --on-primary-container: #341100;
 
-  --secondary: var(--golden);
+  --secondary: var(--color-golden);
   --secondary-foreground: #271900;
   --on-secondary: #271900;
 
@@ -191,8 +191,8 @@
   --success-foreground: #FFFFFF;
   --on-success: #FFFFFF;
 
-  --chart-1: var(--golden);
-  --chart-2: var(--terracotta);
+  --chart-1: var(--color-golden);
+  --chart-2: var(--color-terracotta);
   --chart-3: var(--success);
   --chart-4: var(--error);
   --chart-5: var(--primary);
@@ -210,24 +210,24 @@
 .dark {
   color-scheme: dark;
 
-  --background: var(--night);
-  --foreground: var(--cream);
+  --background: var(--color-night);
+  --foreground: var(--color-cream);
 
-  --surface: var(--night);
+  --surface: var(--color-night);
   --surface-container-low: #1A1C1E;
-  --surface-container: var(--charcoal);
-  --surface-container-high: var(--slate);
-  --on-surface: var(--cream);
+  --surface-container: var(--color-charcoal);
+  --surface-container-high: var(--color-slate);
+  --on-surface: var(--color-cream);
   --on-surface-muted: #B1AAA2;
 
-  --primary: var(--candle);
-  --primary-foreground: var(--night);
+  --primary: var(--color-candle);
+  --primary-foreground: var(--color-night);
   --primary-container: #663E04;
   --on-primary-container: #FFDDBB;
 
-  --secondary: var(--slate);
-  --secondary-foreground: var(--cream);
-  --on-secondary: var(--cream);
+  --secondary: var(--color-slate);
+  --secondary-foreground: var(--color-cream);
+  --on-secondary: var(--color-cream);
 
   --card: var(--surface-container);
   --card-foreground: var(--on-surface);
@@ -236,7 +236,7 @@
 
   --muted: var(--surface-container-low);
   --muted-foreground: var(--on-surface-muted);
-  --accent: var(--slate);
+  --accent: var(--color-slate);
   --accent-foreground: var(--on-surface);
 
   --outline: #767779;
@@ -253,11 +253,11 @@
   --success-foreground: #FFFFFF;
   --on-success: #FFFFFF;
 
-  --chart-1: var(--candle);
-  --chart-2: var(--golden);
+  --chart-1: var(--color-candle);
+  --chart-2: var(--color-golden);
   --chart-3: var(--success);
   --chart-4: var(--error);
-  --chart-5: var(--cream);
+  --chart-5: var(--color-cream);
 
   --sidebar: var(--surface-container-low);
   --sidebar-foreground: var(--on-surface);
@@ -275,5 +275,14 @@
   }
   body {
     @apply bg-background text-foreground font-sans;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
   }
 }
