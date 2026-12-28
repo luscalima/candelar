@@ -26,6 +26,20 @@ export default defineNuxtConfig({
       collections: ['ph'],
     },
   },
+  app: {
+    head: {
+      htmlAttrs: {
+        lang: 'pt-BR',
+      },
+      script: [
+        {
+          key: 'theme-init',
+          tagPosition: 'head',
+          innerHTML: `(function(){try{var s=localStorage.getItem('candelar-theme');var d=s==='dark'||(s!=='light'&&window.matchMedia('(prefers-color-scheme: dark)').matches);var r=document.documentElement;r.classList.toggle('dark',d);r.style.colorScheme=d?'dark':'light'}catch(e){}})()`,
+        },
+      ],
+    },
+  },
   runtimeConfig: {
     appUrl: process.env.APP_URL,
     database: {
