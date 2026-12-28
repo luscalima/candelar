@@ -8,6 +8,7 @@ export default defineNuxtConfig({
     '@nuxt/test-utils/module',
     '@nuxt/icon/module',
     '@nuxt/fonts',
+    '@nuxt/image',
   ],
   fonts: {
     families: [
@@ -36,6 +37,42 @@ export default defineNuxtConfig({
           key: 'theme-init',
           tagPosition: 'head',
           innerHTML: `(function(){try{var s=localStorage.getItem('candelar-theme');var d=s==='dark'||(s!=='light'&&window.matchMedia('(prefers-color-scheme: dark)').matches);var r=document.documentElement;r.classList.toggle('dark',d);r.style.colorScheme=d?'dark':'light'}catch(e){}})()`,
+        },
+      ],
+      meta: [
+        { name: 'robots', content: 'index, follow' },
+        { property: 'og:site_name', content: 'Candelar' },
+        { property: 'og:locale', content: 'pt_BR' },
+        { name: 'twitter:card', content: 'summary' },
+      ],
+      link: [
+        {
+          rel: 'icon',
+          type: 'image/png',
+          sizes: '16x16',
+          href: '/favicon_light_16.png',
+          media: '(prefers-color-scheme: light)',
+        },
+        {
+          rel: 'icon',
+          type: 'image/png',
+          sizes: '32x32',
+          href: '/favicon_light_32.png',
+          media: '(prefers-color-scheme: light)',
+        },
+        {
+          rel: 'icon',
+          type: 'image/png',
+          sizes: '16x16',
+          href: '/favicon_dark_16.png',
+          media: '(prefers-color-scheme: dark)',
+        },
+        {
+          rel: 'icon',
+          type: 'image/png',
+          sizes: '32x32',
+          href: '/favicon_dark_32.png',
+          media: '(prefers-color-scheme: dark)',
         },
       ],
     },
