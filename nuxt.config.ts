@@ -21,6 +21,9 @@ export default defineNuxtConfig({
     prefix: 'App',
     componentDir: '@/components/ui',
   },
+  nitro: {
+    ignore: ['modules/**'],
+  },
   icon: {
     mode: 'svg',
     serverBundle: {
