@@ -2,7 +2,7 @@ import type { VariantProps } from "class-variance-authority"
 import { cva } from "class-variance-authority"
 
 export const fieldVariants = cva(
-  "group/field flex w-full gap-3 data-[invalid=true]:text-destructive",
+  "group/field flex w-full gap-0.5 data-[invalid=true]:text-destructive",
   {
     variants: {
       orientation: {
@@ -37,3 +37,4 @@ export { default as FieldLegend } from "./FieldLegend.vue"
 export { default as FieldSeparator } from "./FieldSeparator.vue"
 export { default as FieldSet } from "./FieldSet.vue"
 export { default as FieldTitle } from "./FieldTitle.vue"
+export { default as FieldSimple } from "./FieldSimple.vue"

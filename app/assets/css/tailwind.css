@@ -167,7 +167,7 @@
   --secondary-foreground: #271900;
   --on-secondary: #271900;
 
-  --card: var(--surface-container);
+  --card: var(--surface-container-low);
   --card-foreground: var(--on-surface);
   --popover: var(--surface-container-low);
   --popover-foreground: var(--on-surface);
