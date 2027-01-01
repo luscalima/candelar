@@ -9,7 +9,20 @@ export default defineNuxtConfig({
     '@nuxt/icon/module',
     '@nuxt/fonts',
     '@nuxt/image',
+    '@nuxtjs/i18n',
   ],
+  i18n: {
+    locales: [
+      {
+        code: 'pt-BR',
+        language: 'pt-BR',
+        name: 'Portuguese',
+      },
+    ],
+    defaultLocale: 'pt-BR',
+    strategy: 'prefix_except_default',
+    customRoutes: 'meta',
+  },
   fonts: {
     families: [
       { name: 'Playfair Display', provider: 'google', weights: [500, 600], subsets: ['latin'] },
