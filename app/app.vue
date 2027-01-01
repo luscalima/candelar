@@ -2,6 +2,8 @@
 
 <template>
   <AppTooltipProvider>
-    <NuxtPage />
+    <NuxtLayout>
+      <NuxtPage />
+    </NuxtLayout>
   </AppTooltipProvider>
 </template>
