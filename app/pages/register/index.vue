@@ -10,6 +10,12 @@ definePageMeta({
   },
 })
 
+useSeo({
+  title: 'Criar conta',
+  description:
+    'Crie sua conta gratuita na Candelar para perguntar, compartilhar e descobrir ideias com pessoas reais.',
+})
+
 const { handleSubmit, isSubmitting } = useValidate(z =>
   z.object({
     username: z
@@ -35,11 +41,11 @@ const onSubmit = handleSubmit(async values => {
   <main class="flex flex-1 flex-col items-center justify-center px-6 py-10">
     <AppCard class="w-full max-w-sm">
       <AppCardHeader>
-        <AppCardTitle
-          class="text-center font-display text-display-lg-mobile text-foreground md:text-headline-md"
+        <h1
+          class="text-center font-display text-display-lg-mobile font-semibold leading-none text-foreground md:text-headline-md"
         >
           Criar conta
-        </AppCardTitle>
+        </h1>
       </AppCardHeader>
 
       <AppCardContent>

@@ -45,6 +45,7 @@ export default defineNuxtConfig({
   },
   app: {
     head: {
+      titleTemplate: '%s — Candelar',
       htmlAttrs: {
         lang: 'pt-BR',
       },

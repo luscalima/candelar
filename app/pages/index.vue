@@ -1,26 +1,12 @@
 <script setup lang="ts">
-const title = 'Candelar — Pergunte, compartilhe e descubra'
-const description =
-  'Plataforma de conversação e perguntas e respostas (Q&A) inspirada na fluidez dos chats de IA, mas com foco na interação entre pessoas reais.'
-const canonicalUrl = new URL('/', useRequestURL()).toString()
-
 definePageMeta({
   layout: 'public',
 })
 
-useSeoMeta({
-  title,
-  description,
-  ogTitle: title,
-  ogDescription: description,
-  ogType: 'website',
-  ogUrl: canonicalUrl,
-  twitterTitle: title,
-  twitterDescription: description,
-})
-
-useHead({
-  link: [{ rel: 'canonical', href: canonicalUrl }],
+useSeo({
+  title: 'Pergunte, compartilhe e descubra',
+  description:
+    'Plataforma de conversação e perguntas e respostas (Q&A) inspirada na fluidez dos chats de IA, mas com foco na interação entre pessoas reais.',
 })
 </script>
 
